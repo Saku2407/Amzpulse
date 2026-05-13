@@ -1,0 +1,6 @@
+{
+  "name": "AmzPulse",
+  "description": "Real-time Amazon (AMZN) financial analytics dashboard featuring ML-driven price forecasting, sentiment analysis, and interactive revenue breakdowns.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
